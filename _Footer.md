@@ -21,3 +21,11 @@ Igual que el botó anteriror, he posat el link del menu principal a l'apartat on
 
 ### 6.Apliqueu-li estil al game.html
 Volent seguir l'estil de les pestanyes anteriors, creat un nou div assiociat a una nova classe game-layout i, el div anteriror també l'he associat a una classe anomenada grid-layout. Posteriorment he fet que cada carta pertanyi a una columna del grid game-layout. En total 4 columnes. Finalment he centrat el botó de return dins del grid.
+
+
+Personalment considero que l'estil de les diverses pàgines m'ha quedat molt bé, sobretot per l'ús del Grid, ja que es veu molt ordenat.
+
+MOLTÍSSIMES GRÀCIES
+
+GDDV
+ELOI ANDREU SERRA
