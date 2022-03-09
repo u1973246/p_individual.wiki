@@ -15,9 +15,9 @@ Com que és el primer cop que he utilitzat GitHub, m'ha costat bastant entendre 
 La mava idea principal d'aquest apartat era crear una variable que guardés l'enllaç del document (index.html) de la primera pràctica. Però buscant informació per internet al final he trobat una manera més fàcil: fer un botó i posar el link del document a l'onclick: 'onclick="location.href='/p1_2/index.html'
 
 ### 5. Modificar el CSS usant GRID
-Aquest, personalment ha sigut l'apartat més difícil per mi. Tot i haver-hi molta informació en internet no acaba d'entendre com s'aplicava el GRID. I diversos cops he hagut de crear documents de prova per veure com funcionava el GRID. Finalment, he relacionat el grid amb un objecte de tipus <div> i he creat 3 files, una per cada butó, deixant el títol fora del Grid. He aprofitat per aplicar el mateix estil al menú principal de l'apartat anterior.
+Aquest, personalment ha sigut l'apartat més difícil per mi. Tot i haver-hi molta informació en internet no acaba d'entendre com s'aplicava el GRID. I diversos cops he hagut de crear documents de prova per veure com funcionava el GRID. Finalment, he relacionat el grid amb un objecte de tipus div i he creat 3 files, una per cada butó, deixant el títol fora del Grid. He aprofitat per aplicar el mateix estil al menú principal de l'apartat anterior.
 
 Igual que el botó anteriror, he posat el link del menu principal a l'apartat onclick del botó.
 
 ### 6.Apliqueu-li estil al game.html
-Volent seguir l'estil de les pestanyes anteriors, creat un nou <div> assiociat a una nova classe <game-layout> i, el <div> anteriror també l'he associat a una classe anomenada <grid-layout>. Posteriorment he fet que cada carta pertanyi a una columna del grid <game-layout>. En total 4 columnes. Finalment he centrat el botó de return dins del grid.
+Volent seguir l'estil de les pestanyes anteriors, creat un nou div assiociat a una nova classe game-layout i, el div anteriror també l'he associat a una classe anomenada grid-layout. Posteriorment he fet que cada carta pertanyi a una columna del grid game-layout. En total 4 columnes. Finalment he centrat el botó de return dins del grid.
