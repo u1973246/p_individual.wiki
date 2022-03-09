@@ -27,5 +27,4 @@ Personalment considero que l'estil de les diverses pàgines m'ha quedat molt bé
 
 MOLTÍSSIMES GRÀCIES
 
-GDDV
 ELOI ANDREU SERRA
