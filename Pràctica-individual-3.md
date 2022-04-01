@@ -10,6 +10,6 @@ Després de passar-hi bestanta estona, he vist que les opcions les guardem utili
 ## DIFICULTAT I TEMPORITZADORS
 Per poder mostrar les cartes inicialment he afegit un metode al objecte Vue (mostrarInicial) que s'executa dins del created. Aixi, només començar ja es mostraràn totes les cartes. Seguidament he afegit una nova variable que depenent de la dificultat, guarda un numero o un altre (aquest numero representa el nombre de segons que mostrarem les cartes). Com que anteriorment ja he creat l'objecte que representa les opcions, obtenir la dificultat no ha sigut difícil. Quan s'acaba el temps, el programa executa un segon mètode que he creat que trona a posar les cartes a back.
 
-Com que tenia problemes amb el watch, he creat un nou atribut del Vue (inicial) que només deixarà executar el codi de watch quan ja s'hagin mostrat les cartes inicialment.
+Inicialment, tot i escriure el mètode correctament, les cartes no s'hem mostraven. Això passava per culpa del WATCH. Per solucionar-ho he creat un nou atribut del Vue (inicial) que només deixarà executar el codi de watch quan ja s'hagin mostrat les cartes inicialment.
 
 També he afegit el css de la pràctica anterior en aquesta 
